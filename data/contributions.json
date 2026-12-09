@@ -1,10 +1,10 @@
 {
   "username": "MAK030504",
-  "fetched_at": "2026-12-08T18:37:49+00:00",
-  "reported_total": 644,
-  "total": 644,
-  "current_streak": 18,
-  "longest_streak": 18,
+  "fetched_at": "2026-12-09T21:11:28+00:00",
+  "reported_total": 647,
+  "total": 647,
+  "current_streak": 19,
+  "longest_streak": 19,
   "best_day": "2026-11-21",
   "best_count": 55,
   "days": [
@@ -1840,8 +1840,13 @@
     },
     {
       "date": "2026-12-08",
-      "count": 15,
+      "count": 16,
       "level": 2
+    },
+    {
+      "date": "2026-12-09",
+      "count": 2,
+      "level": 1
     }
   ]
 }
