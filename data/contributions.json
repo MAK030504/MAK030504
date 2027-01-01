@@ -1,12 +1,12 @@
 {
   "username": "MAK030504",
-  "fetched_at": "2026-12-31T14:39:13+00:00",
-  "reported_total": 1124,
-  "total": 1124,
-  "current_streak": 41,
-  "longest_streak": 41,
-  "best_day": "2026-12-24",
-  "best_count": 56,
+  "fetched_at": "2027-01-01T15:01:52+00:00",
+  "reported_total": 1177,
+  "total": 1177,
+  "current_streak": 42,
+  "longest_streak": 42,
+  "best_day": "2026-12-31",
+  "best_count": 60,
   "days": [
     {
       "date": "2025-12-28",
@@ -431,7 +431,7 @@
     {
       "date": "2026-03-22",
       "count": 30,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-03-23",
@@ -446,7 +446,7 @@
     {
       "date": "2026-03-25",
       "count": 15,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-03-26",
@@ -1701,7 +1701,7 @@
     {
       "date": "2026-12-01",
       "count": 44,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-12-02",
@@ -1731,7 +1731,7 @@
     {
       "date": "2026-12-07",
       "count": 15,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-12-08",
@@ -1756,7 +1756,7 @@
     {
       "date": "2026-12-12",
       "count": 45,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-12-13",
@@ -1811,7 +1811,7 @@
     {
       "date": "2026-12-23",
       "count": 29,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-12-24",
@@ -1821,7 +1821,7 @@
     {
       "date": "2026-12-25",
       "count": 44,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-12-26",
@@ -1836,11 +1836,11 @@
     {
       "date": "2026-12-28",
       "count": 15,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-12-29",
-      "count": 21,
+      "count": 24,
       "level": 2
     },
     {
@@ -1850,8 +1850,13 @@
     },
     {
       "date": "2026-12-31",
-      "count": 49,
+      "count": 60,
       "level": 4
+    },
+    {
+      "date": "2027-01-01",
+      "count": 39,
+      "level": 3
     }
   ]
 }
